@@ -1,0 +1,201 @@
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* MAIN CONTAINER */
+.container {
+    height: 100%;
+    width: 100%;
+     background-color: #e8e1d6;
+
+    display: flex;                 /* FIX */
+    flex-direction: column;        /* stack banner + navbar */
+}
+
+/* TOP BANNER */
+
+
+/* NAVBAR */
+.navbar {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    height: 60px;      /* FIX */
+    width: 100%;       /* FIX */
+
+    flex-direction: row;
+    background-image: url("backg.jpg");
+    padding: 0;
+    margin: 0;
+}
+
+.navbar a:hover{
+   color: rgb(233, 163, 71)
+}
+
+/* LINKS */
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.btn a{
+    color: white;
+    border: 4px solid rgb(255, 255, 255);
+    border-radius: 20px;
+    background-color: rgb(70, 12, 12);
+     padding: 4px;
+}
+
+.main{
+    height: 450px;
+    width: 100%;
+    background-image: url("img.png");
+    background-size: cover;
+}
+
+
+.btn:hover{
+    color: none;
+}
+
+.bigh{
+     font-size: 40px;
+     font-weight: bolder;
+     padding-left: 110px;
+     padding-top: 60px;
+     color: rgb(80, 45, 2);
+     
+}
+
+.bar { 
+    background-color: #e8e1d6; 
+    padding: 12px 0; 
+} /* List styling */ 
+.list {
+     display: flex;
+      justify-content: center; 
+      align-items: center; 
+      gap: 15px; 
+      list-style: none;
+       margin: 0; 
+       padding: 0;
+        flex-wrap: wrap;
+     } /* Pill items */ 
+     
+     .list li { 
+        display: flex; 
+        align-items: center;
+         gap: 8px;
+          padding: 6px 14px;
+           border-radius: 20px;
+            background-color: #f5f2ee;
+             border: 1px solid #d6cfc6; font-size: 14px;
+              font-weight: 500;
+               box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+                cursor: pointer;
+                 transition: 0.2s ease;
+                 } /* Hover effect */
+ .list li:hover {
+     background-color: #ffffff;
+      transform: translateY(-2px); 
+    }
+
+
+.buy-bar {
+     background-color: #e8e1d6;
+      padding: 15px 0; 
+      border-top: 1px solid #d6cfc6;
+       border-bottom: 1px solid #d6cfc6; 
+    } /* Container */ 
+    .buy-container { display: flex;
+         justify-content: center; 
+         align-items: center;
+          gap: 15px; 
+          flex-wrap: wrap;
+         } /* Heading */ 
+         
+         .buy-title { 
+            font-size: 12px; 
+            letter-spacing: 2px; 
+            color: #6b6b6b;
+         } /* Buttons */
+          .buy-btn { 
+            padding: 6px 14px;
+             border-radius: 8px; 
+             color: white; font-size: 13px; 
+             font-weight: bold;
+              text-decoration: none; 
+            } /* Brand Colors */ 
+            .blinkit { background-color: #f4c400; color: black; } .zepto { background-color: #6c4cff; } .instamart { background-color: #ff6a00; } .bigbasket { background-color: #7ac142; } /* Extra text */ .extra-text { font-size: 12px; color: #8a8a8a; }
+
+           
+            .hero { display: flex; 
+                height: 300px;
+             } 
+            /* Left & Right images */ 
+            .hero img { width: 33.33%; height: 100%; object-fit: cover; } /* Center box */ .center { width: 33.33%; background-color: #3b1605; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 30px; } /* Text styling */ .center h5 { color: #d4a95a; letter-spacing: 3px; font-size: 12px; } .center h1 { font-size: 42px; margin: 10px 0; } .center p { font-size: 14px; color: #ddd; } /* Button */ .btn1 { margin-top: 20px; padding: 12px 25px; border-radius: 25px; background: #d4a95a; color: black; text-decoration: none; font-weight: bold; }
+.footer{
+    height: 50px;
+    width: 100%;
+    background-color: #91877a;
+     align-items: center;
+     display: flex;
+     justify-content: center;
+}
+
+.contact{
+    height: 330px;
+    background-color: #403d3d;
+    color: white;
+    
+}
+.contact h2{
+   padding-left: 690px;
+   padding-top: 10px;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    display: block;
+    width: 30%;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid yellow;
+}
+
+.contact button{
+    border: 4px solid yellow;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: large;
+}
+
+button:hover {
+    cursor:pointer;
+}
+
+select, textarea {
+    width: 30%;
+    padding: 10px;
+    margin: 10px auto;
+    display: block;
+}
+
+form {
+    text-align: center;
+    margin: 20px;
+}
